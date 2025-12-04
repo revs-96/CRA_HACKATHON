@@ -1,0 +1,27 @@
+# General
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Node
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+pnpm-debug.log
+
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore ONLY the backend venv
+backend/venv/
+
+# Common env files
+.env
+.venv/
+env/

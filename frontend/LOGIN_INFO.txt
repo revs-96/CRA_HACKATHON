@@ -1,0 +1,36 @@
+
+                    CRA.AI - LOGIN INFORMATION                  ║
+
+
+
+Username: admin
+Password: admin123
+
+
+
+1. Open the application in your browser
+2. Go to the login page
+3. Enter username: admin (without @miaoda.com)
+4. Enter password: admin123
+5. Click "Sign In"
+
+  IMPORTANT NOTES:
+ If the account doesn't exist, create it using the signup form
+ Use these exact credentials when signing up
+ First user automatically becomes administrator
+ Change password after first login in production
+
+ Quick Start: See QUICK_START.md
+ Full Guide: See CRA_AI_GUIDE.md
+ Default Credentials: See DEFAULT_CREDENTIALS.md
+ Credentials Storage: See DATA - Credentials/credentials.json
+
+This is a default credential for testing and development.
+For production use:
+ Change the password immediately
+ Create individual user accounts
+ Use strong, unique passwords
+ Enable additional security measures
+
+
+Last Updated: 2025-11-26
